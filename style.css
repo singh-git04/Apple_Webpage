@@ -19,7 +19,8 @@
 body {
     height: 100vh;
     width: 100%;
-    font-family: apple;
+    scroll-behavior: smooth;
+    
 }
 
 /* Main container */
@@ -57,6 +58,7 @@ body {
 
 #section1 h1{
     font-size: 60px;
+     font-family: apple;
     color: white;
     padding-top: 25px;
 }
@@ -66,6 +68,7 @@ body {
     font-size: 30px;
     padding-top: 10px;
     font-weight: 100;
+    font-family: slimtext;
 }
 
 /* Buttons in section 1 */
@@ -102,12 +105,12 @@ body {
 
 /* Section 2 (container) */
 #section2{
-    height: 70%;
+    height: 63%;
     font-family: slimtext;
     font-size: 34px;
     background-color: #F5F5F7;
-    border: 10px solid rgb(0 4px 15px rgba(0,0,0,0.2));
-    box-shadow: 5px solid black;
+    border: 10px solid whitesmoke;
+    box-shadow: 5px 5px 1000px rgba(20, 7, 7, 0.4);
 
     display: flex;
     flex-direction: column;
@@ -117,7 +120,8 @@ body {
 
     background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_large.jpg);
     background-repeat: no-repeat;
-    background-position: center; 
+    background-position: bottom center; 
+    background-size: cover;
 }
 
 #section2 h1{
@@ -158,20 +162,191 @@ body {
 /* Section 3 */
 #section3{
     background-color: blue;
-     height: 70%;
+     height: 60%;
      display: flex;
-     border: 5px;
-     border-color: rgb(0, 0, 0);
+     justify-content: space-between;
+     align-items: center;
+     border-style: none;
+     overflow: hidden;
+
+    
 }
 
 #box1{
     height: 100%;
     width: 50%;
-    background-color: brown;
+    background-color: #F5F5F7;
+    border: 5px solid #F3EDED;
+
+   
+
+       /* Heading */
+      text-align: center;
+      padding-top: 45px;
+
+    /* Image */
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/iphone-17/promo_iphone_17__bhofuohbsu3m_medium.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain ;
+    overflow: hidden;
 }
 
 #box2{
     height: 100%;
     width: 50%;
-    background-color: violet;
+    background-color: #F5F5F7;
+     border: 5px solid #F3EDED;
+
+     /* Heading */
+      text-align: center;
+      padding-top: 40px;
+      
+
+     /* Image */
+     background-image: url(https://www.apple.com/v/home/ch/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_medium.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 85% auto;
+    overflow: hidden;
+
+}
+
+#box1 h1, #box2 h1{
+    font-size: 30px;
+    font-weight: 150;
+    font-family: apple;
+}
+
+#box1 h5, #box2 h5{
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 100;
+    font-family: slimtext;
+}
+
+/* Section-3 btn */
+
+#section3-btn {
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#box1 button, #box2 button{
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 27px;
+    border: 2px solid #0071E3;
+    cursor: pointer;
+}
+
+
+#section3 #box1 h1 {
+    font-size: 35px;
+    font-family: apple;
+}
+
+/* Section 4 */
+#section4{
+    height: 60%;
+    width: 100%;
+    background-color: crimson;
+    border: 5px solid #F3EDED;
+    display: flex;
+    text-align: center;
+}
+
+#box3{
+    height:100%;
+    width: 50% ; 
+    padding: 40px;
+    background-color: #1a1717;
+    border: 5px solid#F3EDED;
+
+
+    /* Image */
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_large.jpg);
+        background-size: cover;
+    background-position: center;
+}
+
+#box4{
+    height:100%;
+    width: 50% ;
+    background-color: #e7e2e2;
+    border: 5px solid #F3EDED;
+
+
+    
+    /* Image */
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/apple-watch-se-3/promo_apple_watch_se_3__fz5y29qx5mmy_large.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* font */
+#box3 h1 , #box4 h1{
+    font-family: apple;
+    font-weight: 100;
+    font-size: 40px;
+}
+
+#box3 h5 , #box4 h5{
+    font-family: slimtext;
+    font-weight: 100;
+    font-size: 20px;
+    text-wrap: 20px;
+}
+
+    
+#box3 h5{
+    word-wrap: break-word;
+    line-height: 1.3;
+    width: 240px;
+    position: absolute;
+    left: 350px;
+    
+}
+
+/* section 4 btn */
+
+#box3 button, #box4 button{
+
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: 2px solid #0071E3;
+    cursor: pointer;
+    border-radius: 27px;
+    gap: 20px;
+}
+
+#box3 button{
+    margin-top: 70px ;
+}
+
+
+#box4 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+#box4 #section4-btn {
+    margin-top: 20px;
+    display: flex;
+    gap: 30px;
+    
+}
+
+#box3 #section4-btn{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
 }
